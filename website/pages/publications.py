@@ -21,6 +21,18 @@ PUBLICATIONS = [
             {
                 "format": "Article",
                 "format_color": "blue",
+                "titre": "Automatiser un irritant, c'est le rendre permanent",
+                "editeur": "Ordre des administrateurs agréés du Québec",
+                "resume": (
+                    "L'automatisation a accéléré le traitement. Mais a-t-elle "
+                    "amélioré le processus ?"
+                ),
+                "url": "https://www.adma.qc.ca/outils/articles/gestion/automatiser_un_irritant_est_le_rendre_permanent/",
+                "cta": "Lire l'article",
+            },
+            {
+                "format": "Article",
+                "format_color": "blue",
                 "titre": "Irritants opérationnels et sources de friction organisationnelle",
                 "editeur": "Ordre des administrateurs agréés du Québec",
                 "resume": (
